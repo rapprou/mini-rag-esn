@@ -105,7 +105,7 @@ frontend/        # SPA vanilla JS (dark/light, historique, sources)
 | `OPENAI_API_KEY` | Oui | — | Clé API OpenAI |
 | `DATABASE_URL` | Non | — | Connexion psycopg2 directe (plus rapide) |
 | `EMBEDDING_MODEL` | Non | `text-embedding-3-small` | Modèle d'embedding OpenAI |
-| `CLAUDE_MODEL` | Non | `claude-sonnet-4-6` | Modèle Claude |
+| `CLAUDE_MODEL` | Non | `claude-sonnet-5-6` | Modèle Claude |
 | `CHUNK_SIZE` | Non | `500` | Taille des chunks en tokens |
 | `CHUNK_OVERLAP` | Non | `50` | Recouvrement entre chunks |
 
